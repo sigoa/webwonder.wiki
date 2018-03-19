@@ -3,8 +3,10 @@
 allows you to run arbitrary ECMA script = Java Script for free on github
 
 the *** OP thought it was cool to mix in two completely separate things:
-first : flat pages
-seconf: frozen ("static") pages
+
+firstly : flat pages
+
+secondly: frozen ("static") pages
 
 to make this mess as bloody screwed up as possible. thank you very much.
 
