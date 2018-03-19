@@ -12,4 +12,4 @@ so, this project does employ BOTH:  FLASK FLAT PAGES , which is another extensio
 
 project pages lebowski .md    looks like a flat page though, but is not being served for real.
 
-very fuken confusing.
+very fuken confusing. the OP also left tons of redundant crap in the prooject.
